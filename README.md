@@ -11,6 +11,16 @@ Extension available:
 [![Chrome](assets/chrome.png "Chrome")](https://chrome.google.com/webstore/detail/openreview-quicklook/efoabjckcjahofacmgekfhjadpjlmcap?hl=en&authuser=0)
 [![Edge](assets/edge.png "Edge")](https://microsoftedge.microsoft.com/addons/detail/openreview-quicklook/filopbleifodbgnhaelacfmddhookhka)
 
+**Tampermonkey**
+
+1. Install the Tampermonkey browser extension.
+2. Open the Tampermonkey dashboard, go to **Utilities**, and import [openreview-quicklook.user.js](./openreview-quicklook.user.js).
+3. Enable the **OpenReview Quicklook** script on the dashboard.
+4. Open the browser's extension settings for Tampermonkey and enable **Allow User Scripts** (or **允许运行用户脚本**).
+5. Open an OpenReview forum page.
+
+The user script supports ARR decimal assessments, review averages, decisions, and links back to each review.
+
 ----
 
 **Features**
